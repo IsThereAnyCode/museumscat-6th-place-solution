@@ -244,5 +244,5 @@ deterministic resolver rules.
 
 This folder is the public write-up. The full experiment ledger, exact costs, content hashes,
 notebook builders, result-bundle audits, and the rejected-ablation details live in the private
-working repository; the figures here can be regenerated from that project with
-`scripts/build_solution_writeup_figures.py` and `scripts/build_final_architecture_figure.py`.
+working repository. Every figure value shown here was recomputed from the stored result
+bundles before publication.
